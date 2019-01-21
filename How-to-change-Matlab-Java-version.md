@@ -10,7 +10,7 @@ For example, if the JDK is installed in D:\jdk1.2.1 on Windows and the rt.jar fi
 
 On UNIX, if the JDE is installed in /usr/openv/java/jre/lib and the rt.jar is in /usr/openv/java/jre/lib, set MATLAB_JAVA to the path /usr/openv/java/jre.
 
-3. Set the MATLAB_JAVA Environment Variable to this Path
+3. Set the **MATLAB_JAVA** Environment Variable to this Path
 The way you set or modify the value of the MATLAB_JAVA variable depends on which platform you are running MATLAB on. Windows NT/2000/XP.   To set MATLAB_JAVA on Windows NT, Windows 2000, or Windows XP,
 * a)	Click Settings in the Start Menu
 * b)	Choose Control Panel
